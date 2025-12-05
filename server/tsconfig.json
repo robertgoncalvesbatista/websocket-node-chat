@@ -1,0 +1,29 @@
+// https://github.com/tsconfig/bases/blob/main/bases/node22.json
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+  "display": "Node 22",
+  "_version": "22.0.0",
+
+  "compilerOptions": {
+    "lib": ["es2024", "ESNext.Array", "ESNext.Collection", "ESNext.Iterator"],
+    // Ignore module structure
+    "module": "nodenext",
+    "target": "es2022",
+
+    "strict": true,
+    // Use correct ESM import behavior
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node16",
+
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+
+  "extends": "@tsconfig/node22/tsconfig.json",
+  "include": ["src/**/*", "src/lib/DatabaseORM.ts"],
+  "exclude": ["node_modules"]
+}
