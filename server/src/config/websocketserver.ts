@@ -9,7 +9,7 @@ const websocket = new Websocket();
 
 function websocketserver(server: HTTPServer) {
   const wss = new WebSocketServer({ server: server });
-  wss.on("connection", websocket.onConnection);
+  wss.on("connection", websocket.onConnection.bind(websocket));
 
   console.log(`App Web Socket Server is running!`);
 

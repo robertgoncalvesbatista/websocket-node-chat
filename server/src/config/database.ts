@@ -1,8 +1,8 @@
 import { DatabaseSync } from "node:sqlite";
 
-import { DATABVASE_PATH } from "./application.ts";
+import { DATABASE_PATH } from "./application.ts";
 
 /**
  * Conexão com o banco
  */
-export const connectionDB = new DatabaseSync(DATABVASE_PATH);
+export const connectionDB = new DatabaseSync(DATABASE_PATH);

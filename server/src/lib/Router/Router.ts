@@ -12,6 +12,14 @@ class Router extends BaseRouter {
   public post(path: string, callback: RouteCallback) {
     this.routes.push({ path, method: "POST", callback });
   }
+
+  public put(path: string, callback: RouteCallback) {
+    this.routes.push({ path, method: "PUT", callback });
+  }
+
+  public delete(path: string, callback: RouteCallback) {
+    this.routes.push({ path, method: "DELETE", callback });
+  }
 }
 
 export default Router;
