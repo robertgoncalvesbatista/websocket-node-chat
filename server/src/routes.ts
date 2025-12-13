@@ -1,27 +1,33 @@
-import Router from "./lib/Router.ts";
+import HTTP from "./enums/http.ts";
+import Router from "./lib/Router/Router.ts";
 
 const router = new Router();
 
 router.get("/", (req, res) => {
-  const response = JSON.stringify({ message: "Hello robert!" });
-
-  res
-    .writeHead(200, {
-      "Content-Length": Buffer.byteLength(response),
-      "Content-Type": "text/plain",
-    })
-    .end(response);
+  res.status(HTTP.OK).send({ message: "Bem-vindo ao Servidor!" });
 });
 
-router.get("/main", (req, res) => {
-  const response = JSON.stringify({ message: "Hello robert!" });
+router.get("/user", (req, res) => {
+  // const database = new DatabaseORM();
 
-  res
-    .writeHead(200, {
-      "Content-Length": Buffer.byteLength(response),
-      "Content-Type": "text/plain",
-    })
-    .end(response);
+  // const users = database.select("users", "*");
+
+  res.status(HTTP.OK).send({ data: req.params });
+});
+
+router.post("/user", (req, res) => {
+  // const database = new DatabaseORM();
+
+  // const user = database.insert("users", [
+  //   {
+  //     id_user: 1,
+  //     name: "robert",
+  //     email: "l8G1u@example.com",
+  //     password: "123456",
+  //   },
+  // ]);
+
+  res.status(HTTP.OK).send({ data: req.body });
 });
 
 export default router;
