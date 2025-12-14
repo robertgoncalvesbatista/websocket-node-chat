@@ -20,10 +20,10 @@
     "noEmit": true,
 
     "outDir": "dist",
-    "rootDir": "src"
+    "rootDir": "/"
   },
 
   "extends": "@tsconfig/node22/tsconfig.json",
-  "include": ["src/**/*", "src/lib/DatabaseORM.ts"],
+  "include": ["src/**/*"],
   "exclude": ["node_modules"]
 }

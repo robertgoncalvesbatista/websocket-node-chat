@@ -1,6 +1,6 @@
 import { IncomingMessage, ServerResponse } from "node:http";
 
-import HTTP from "../enums/http.ts";
+import HTTP from "../constants/http.ts";
 
 type TServerResponse = ServerResponse<IncomingMessage> & {
   req: IncomingMessage;

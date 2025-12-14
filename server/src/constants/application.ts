@@ -1,7 +1,7 @@
 /**
  * Caminho do base de dados
  */
-export const DATABASE_PATH = "src/database/orm.db";
+export const DATABASE_PATH = "storage/database/orm.db";
 
 /**
  * Host do servidor

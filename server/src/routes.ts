@@ -1,4 +1,4 @@
-import HTTP from "./enums/http.ts";
+import HTTP from "./constants/http.ts";
 import Router from "./lib/Router/Router.ts";
 
 const router = new Router();

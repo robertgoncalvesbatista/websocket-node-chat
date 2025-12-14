@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS empresas (
+    id_user INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    password VARCHAR(100)
+);

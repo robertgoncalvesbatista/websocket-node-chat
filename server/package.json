@@ -6,7 +6,7 @@
   "scripts": {
     "start": "npx tsx --env-file=.env src/index.ts",
     "dev": "npx tsx watch --env-file=.env src/index.ts",
-    "migrate": "npx tsx src/database/migrations.ts"
+    "migrate": "npx tsx database/migrations.ts"
   },
   "type": "module",
   "keywords": [],
